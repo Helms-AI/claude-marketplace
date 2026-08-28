@@ -256,6 +256,24 @@
         "pytorch",
         "tensorflow"
       ]
+    },
+    {
+      "name": "hol-guard",
+      "source": "./plugins/hol-guard",
+      "description": "Local-first runtime safety for AI coding agents using HOL Guard approvals, receipts, and pre-tool protection.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Hashgraph Online"
+      },
+      "category": "security",
+      "tags": [
+        "security",
+        "guardrails",
+        "agent-safety",
+        "runtime-safety",
+        "approvals",
+        "audit"
+      ]
     }
   ]
 }
