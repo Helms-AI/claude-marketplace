@@ -1,0 +1,15 @@
+{
+  "name": "hol-guard",
+  "description": "Protect supported local AI coding-agent harnesses with HOL Guard before state-changing tool execution.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Hashgraph Online",
+    "url": "https://hol.org/guard"
+  },
+  "homepage": "https://hol.org/guard",
+  "repository": "https://github.com/hashgraph-online/hol-guard",
+  "license": "Apache-2.0",
+  "skills": [
+    "./skills/"
+  ]
+}
